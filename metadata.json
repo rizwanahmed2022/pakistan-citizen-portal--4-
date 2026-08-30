@@ -1,0 +1,6 @@
+{
+  "name": "Pakistan Citizen Portal",
+  "description": "Official municipal civic complaint redressal portal for citizens and government officers with real-time tracking, priority scoring, and citizen feedback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

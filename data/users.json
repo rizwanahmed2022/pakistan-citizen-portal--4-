@@ -1,0 +1,26 @@
+[
+  {
+    "id": "usr_root_admin_rizwan",
+    "name": "Rizwan (Super Admin)",
+    "email": "irizwanms@gmail.com",
+    "role": "officer",
+    "passwordHash": "$2b$10$dm6YQUftcETY.XrRbKFfUOwV6pD8MqEQOQJtdn31SEdvOqZFirAlG",
+    "createdAt": "2026-08-30T23:08:36.016Z"
+  },
+  {
+    "id": "usr_citizen_default",
+    "name": "Tariq Mehmood (Citizen)",
+    "email": "citizen@example.com",
+    "role": "citizen",
+    "passwordHash": "$2b$10$dm6YQUftcETY.XrRbKFfUOXyWzrYk/3LKtIjBkTJf9S2RdEMJUzpi",
+    "createdAt": "2026-08-30T23:08:36.017Z"
+  },
+  {
+    "id": "usr_1788131858625_978",
+    "name": "Shahab",
+    "email": "syed@gmail.com",
+    "role": "citizen",
+    "passwordHash": "$2b$10$kTRXZAsmq6bKYxHwPzNpeuhlxu5VYz.5EN3ElnK.bo.nZQxgi.Qii",
+    "createdAt": "2026-08-30T23:17:38.625Z"
+  }
+]
