@@ -22,5 +22,13 @@
     "role": "citizen",
     "passwordHash": "$2b$10$kTRXZAsmq6bKYxHwPzNpeuhlxu5VYz.5EN3ElnK.bo.nZQxgi.Qii",
     "createdAt": "2026-08-30T23:17:38.625Z"
+  },
+  {
+    "id": "usr_1788132277034_227",
+    "name": "salam",
+    "email": "abdulsalam@gmail.com",
+    "role": "citizen",
+    "passwordHash": "$2b$10$bYlQyQpw1KZsEl6VzVrqYO4cx.kG6Cfe7mH152AFeS/NSpN6Kgfn.",
+    "createdAt": "2026-08-30T23:24:37.034Z"
   }
 ]
